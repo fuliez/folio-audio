@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+
+# Build & distribution outputs
+out/
+dist/
+release/
+build/
+
+# Local databases, caches & user data
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.tsbuildinfo
+.cache/
+covers/
+wallpapers/
+userData/
+
+# Local test audio & media files
+*.mp3
+*.m4b
+*.m4a
+*.flac
+*.ogg
+*.wav
+*.aac
+*.opus
+test-audio/
+sample-audio/
+fixtures-local/
+
+# Logs & diagnostics
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage & test artifacts
+coverage/
+.vitest/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
